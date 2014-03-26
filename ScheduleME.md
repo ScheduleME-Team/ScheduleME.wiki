@@ -1,3 +1,4 @@
+# An easy way to make employee scheduling the least of your business' problems.
 ## Idea: 
 Shareable Online Schedule Maker and Distribution Application
 ## Details: 
