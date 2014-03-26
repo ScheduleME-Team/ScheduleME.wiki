@@ -1,8 +1,8 @@
 ### An easy way to make employee scheduling the least of your business' problems.
 ## Idea: 
-Shareable Online Schedule Maker and Distribution Application
+Share-able Online Schedule Maker and Distribution Application
 ## Details: 
-Any workplace with multiple employees has to deal with the same task week in and week out. Composing a schedule, distributing it, and keeping track of hours worked for each employee. We propose creating a free open source web application where someone  (i.e., a workplace manager) could log on and create a comprehensive shift schedule for multiple other users (i.e., employees) and easily send the notifications (via email) to check the published schedule given a specified link to a shared schedule.
+Any workplace with multiple employees has to deal with the same task week in and week out. Composing a schedule, distributing it, and keeping track of hours worked for each employee. Small business owners who don't want to fork out hundreds of dollars on a scheduling software but also would rather not keep track of their schedule on a physical calendar would want to use this application. Anyone who would like to easily organize and track their business' labor costs would want to use this application. We would like to create a free open source web application where someone  (i.e., a workplace manager) could log on and create a comprehensive shift schedule for multiple other users (i.e., employees) and easily send the notifications (via email) to check the published schedule given a specified link to a shared schedule.
 
 ## Core Features: 
 * Calendar
