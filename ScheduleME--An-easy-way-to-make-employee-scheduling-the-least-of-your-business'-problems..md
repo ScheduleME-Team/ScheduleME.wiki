@@ -12,10 +12,10 @@ Details: Any workplace with multiple employees has to deal with the same task we
 ## Ambitious Goals:
 * Integration to Google calendar
 * Reminder notifications for employees about their shift 
-* Reuseable week shift templates, with times of shifts already set. All you have to update is the employee who will be working that day.
-* Scaling zoom in zoom out
+* Reusable week shift templates, with times of shifts already set. All you have to update is the employee who will be working that day.
+* Scaling zoom in zoom out.
 ## Notes/Ideas:
-* Intuitive timing ie times make sense start time can't be after end time. Am/PM 
+* Intuitive timing (i.e.) times make sense start time can't be after end time. Am/PM.
 * Set maximum employees that can be working at a time. 
 * Minimum time an Employee must be working in one shift 
 * Alerts to let you know when you schedule people with certain constraints. 
