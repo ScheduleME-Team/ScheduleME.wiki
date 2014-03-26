@@ -11,11 +11,13 @@ Any workplace with multiple employees has to deal with the same task week in and
 * Ability to add shift for a particular employee to a day on the calendar. 
 * Multiple distribution possibilities (text message, email, print out, Google calendar)
 * Employee view / employer view
+
 ## Ambitious Goals:
 * Integration to Google calendar
 * Reminder notifications for employees about their shift 
 * Reusable week shift templates, with times of shifts already set. All you have to update is the employee who will be working that day.
 * Scaling zoom in zoom out.
+
 ## Notes/Ideas:
 * Intuitive timing (i.e.) times make sense start time can't be after end time. Am/PM.
 * Set maximum employees that can be working at a time. 
