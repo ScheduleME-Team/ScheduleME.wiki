@@ -31,8 +31,10 @@ Any workplace with multiple employees has to deal with the same task week in and
 * Node.js
 * Angular.js
 * MongoDB
+
 ## Open Source License: 
 * MIT
+
 ## Possible open source code to use:
 http://codepen.io/bebop06/pen/GhCAb
 
