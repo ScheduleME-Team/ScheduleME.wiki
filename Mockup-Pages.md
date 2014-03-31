@@ -1,5 +1,5 @@
 ## Landing page
-![](http://www.andrewhyte.me.pn/ScheduleME_Landing.jpg)
+![](http://andrewhyte.me.pn/ScheduleME_About.jpg)
 
 ## About page
 ![](http://www.andrewhyte.me.pn/ScheduleME_About.jpg)
