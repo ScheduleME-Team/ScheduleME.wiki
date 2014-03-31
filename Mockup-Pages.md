@@ -1,8 +1,8 @@
 ## Landing page
-![](file:///F:/workspace/360/ScheduleME/ScheduleME_Landing.jpg)
+![](F:/workspace/360/ScheduleME/ScheduleME_Landing.jpg)
 
 ## About page
-![](file:///F:/workspace/360/ScheduleME/ScheduleME_About.jpg)
+![](F:/workspace/360/ScheduleME/ScheduleME_About.jpg)
 
 ## Contact page
-![](file:///F:/workspace/360/ScheduleME/ScheduleME_Contact.jpg)
+![](F:/workspace/360/ScheduleME/ScheduleME_Contact.jpg)
