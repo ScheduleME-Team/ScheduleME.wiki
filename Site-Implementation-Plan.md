@@ -19,12 +19,12 @@
 ## DataBase
 
 * Employer
--first
--last
--email (primary key)
--phone
--OAuth(passport)?
--Company Name
+* -first
+* -last
+* -email (primary key)
+* -phone
+* -OAuth(passport)?
+* -Company Name
 
 * Employee
 * -email (primary key)
