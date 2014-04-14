@@ -5,19 +5,37 @@
 
 ## Back-end
 
-### Language
+### Framework
 
 * Node.js
 
 ### Features
 
+### Server Communication
+* Authentication with Passport for Node.
+* Create new User Employer only
+* Employer can create employee objects
+* Store a new schedule 
 ## DataBase
 
 * Employer
+* -first
+* -last
+* -email (primary key)
+* -phone
+* -OAuth(passport)?
+* -Company Name
+
 * Employee
-* --Day
-* ---Schedule
+* -email (primary key)
+* -first
+* -last
+* -phone
+* -OAuth(passport)?
+ 
 * Month
 * --Week
 * ---Day
-* ----Schedule
+* ----Shift
+* -----Employee email (Primary Key)
+* -----Time Interval
