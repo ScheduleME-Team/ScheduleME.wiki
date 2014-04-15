@@ -1,10 +1,10 @@
 # Andrew Hyte
 
-* Redoing and finishing the code for a responsive website using Twitter Bootstrap 3. 
-* Changed to using a noSQL database called Firebase instead of MongoDB.
-* Created our Firebase for the ScheduleME app.
-* Modeled the JSON data structures which we will store in the database. Here is the write up on the data structures: [Data Structure Plan](https://github.com/L7ucky/ScheduleME/wiki/Site-Implementation-Plan)
-* Wrote a Simple server without routing using  Node.js.
+* Redoing and finishing the code for a responsive website using **Twitter Bootstrap 3**. 
+* Changed to using a **noSQL** database called **Firebase** instead of MongoDB.
+* Created our **Firebase** for the ScheduleME app.
+* Modeled the **JSON** data structures which we will store in the database. Here is the write up on the data structures: [Data Structure Plan](https://github.com/L7ucky/ScheduleME/wiki/Site-Implementation-Plan)
+* Wrote a simple **server** using **Node.js**. (routing is still unfinished)
 
 
 # Jordan Montierth
