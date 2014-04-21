@@ -6,7 +6,7 @@
 
 * Post request for submitting shifts. This will consist of a company with days and shifts for those days which contain hours and the employee on the shift
 
-## database relations using :
+## database relation model using :
 
 http://ondras.zarovi.cz/sql/demo/
 goto load/save on the right and then load from browser...
