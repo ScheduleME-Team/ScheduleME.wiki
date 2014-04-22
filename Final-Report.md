@@ -10,3 +10,4 @@ Many new features could be added to the ScheduleME application:
 * Allow for shift persistence between sessions(we're already very close)
 * Allow for employee persistence between sessions(we're very close on this as well)
 * Create a separate interface for employees to be able to log on and look at their schedules
+* Make the Calendar responsive, also for mobile.
