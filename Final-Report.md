@@ -3,5 +3,5 @@ ScheduleME is an application that small businesses can use to create and send sc
 
 
 #Database Schema
-
+![](https://www.dropbox.com/s/vz9mlcl0abbm779/DataStructures.png)
 #Future Work
