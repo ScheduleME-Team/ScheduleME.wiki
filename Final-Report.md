@@ -3,7 +3,7 @@ ScheduleME is an application that small businesses can use to create and send sc
 
 
 #Database Schema
-![https://www.dropbox.com/s/vz9mlcl0abbm779/DataStructures.png](https://www.dropbox.com/s/vz9mlcl0abbm779/DataStructures.png)
+https://www.dropbox.com/s/vz9mlcl0abbm779/DataStructures.png
 #Future Work
 Many new features could be added to the ScheduleME application:
 * We would like to implement an interface that allows for sending schedules via text in addition to email
