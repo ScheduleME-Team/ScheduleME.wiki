@@ -10,13 +10,32 @@ We are using a No SQL database to store our data. MongoDB was our final database
 
 #Screenshots and Feature Explanations
 
+![](https://lh5.googleusercontent.com/HetJko_NAghAKuphyLg1jNdEZBjIHPeIs0nRb3lk3A=s209-p-no)
+
+The landing page is done mostly with twitter bootstrap3. The CSS is a theme called grayscale. The site is one big page which uses anchors for the menu items. The fixed top menu bar becomes clear when the scroll bar is at the top of the page and becomes black when you scroll down at all. 
+
+![](https://lh4.googleusercontent.com/-YMz4jzO2zEU/U1h_N4oKbcI/AAAAAAAAACk/pvj3mfJUeA4/w1118-h635-no/Tryit.png)
+
+The login button is a google button provided by passport.js and bootstrap. We had local login modals implemented but decided to go with just the google login because we were doing so much with emails and google calendar.
+
+
+![](https://lh5.googleusercontent.com/-_V2DigWxxx8/U1h_OVf7gYI/AAAAAAAAACo/flKoWOaCKU8/w1118-h701-no/Responsive.png)
+
+The landing page is fully responsive and works well even on a mobile device. However the calendar is not responsive at this point (see future work)
+
+### Calendar full view
+
 ![](https://lh6.googleusercontent.com/-VfGpk0Hbqjo/U1h1B4NSGXI/AAAAAAAAABU/4l0rXrF-GvI/w1118-h699-no/Calendar+full.png)
 
 The calendar is made with the D3 library. It allows us zooming animations to the calender and makes all of the navigation very streamlined and easy to use. click to zoom in and click again to zoom back out. You can choose dates as far in the future as you want by clicking the over arrow at the right side of the screen. The date picker is a mixture of Bootstrap and jquery and allows you to type in the date or select it from the popup image. You cannot choose a date before the current date a schedule must be made for the current day or for the future. The send button will query the database for shifts between the days you select and send emails to the employees who have shifts during that timeperiod. All employees and shift data is persistant. YOU MUST CLICK SAVE BEFORE YOU CLICK SEND!
 
+### Calendar Zoomed in
+
 ![](https://lh6.googleusercontent.com/-YX6-9o3Wdik/U1h1KXpQbeI/AAAAAAAAABs/V29A6cNFn6g/w1118-h699-no/zoomed+in.png)
 
 You may add employees to the database. New employees show up in your employee box where you may select an employee and then click on a start time and an end time. Delete an employee or a shift. (see known issues) When shift data has been set for a day when you zoom-out to the full screen again, the day will appear in a darkened color. You can click on any of the adjacent days and the focus will change to that day. 
+
+### Upgraded Themes
 
 ![](https://lh4.googleusercontent.com/-9R-lo0p9FZE/U1h1ErAyfEI/AAAAAAAAABk/8-c9wxch3SE/w1118-h711-no/Facelift_mainscreen.png)
 
