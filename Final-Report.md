@@ -49,7 +49,7 @@ This screen shot is of our our updated theme.
 Many new features could be added to the ScheduleME application:
 * We would like to implement an interface that allows for sending schedules via text in addition to email
 * Create a separate interface for employees to be able to log on and look at their schedules
-* Make the Calendar responsive, also for mobile.
+* Make the Calendar responsive to browser resizing, also for mobile.
 * Export data to Google Calendar.
 
 ##Known Issues
