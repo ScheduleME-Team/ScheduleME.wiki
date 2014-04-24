@@ -10,7 +10,7 @@ We are using a No SQL database to store our data. MongoDB was our final database
 
 #Screenshots and Feature Explanations
 
-![](https://lh5.googleusercontent.com/HetJko_NAghAKuphyLg1jNdEZBjIHPeIs0nRb3lk3A=s209-p-no)
+![](https://lh6.googleusercontent.com/-sbcKQl6itzA/U1h_Q6JyEAI/AAAAAAAAACw/Jho5J0xldNw/w1118-h633-no/Landing+page.png)
 
 The landing page is done mostly with twitter bootstrap3. The CSS is a theme called grayscale. The site is one big page which uses anchors for the menu items. The fixed top menu bar becomes clear when the scroll bar is at the top of the page and becomes black when you scroll down at all. 
 
