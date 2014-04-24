@@ -3,11 +3,38 @@ ScheduleME is an application that small businesses can use to create and send sc
 
 
 #Database Schema
-https://www.dropbox.com/s/vz9mlcl0abbm779/DataStructures.png
-#Future Work
+
+![](https://lh5.googleusercontent.com/-Fz0GGfp2ivY/U1h1ALe1aUI/AAAAAAAAABM/AcmfgPgum3Y/w523-h460-no/DataStructures.png)
+
+We are using a No SQL database to store our data. MongoDB was our final database choice although we also learned a lot about using firebase but decided that there was more documentation on MongoDB. There is a one to many relationship between Users(employer) and Employees and a one to many relationship between Employee and Shifts. All of the collections store an email address as a link to other collections(like a primary key).
+
+#Screenshots and Feature Explanations
+
+![](https://lh6.googleusercontent.com/-VfGpk0Hbqjo/U1h1B4NSGXI/AAAAAAAAABU/4l0rXrF-GvI/w1118-h699-no/Calendar+full.png)
+
+The calendar is made with the D3 library. It allows us zooming animations to the calender and makes all of the navigation very streamlined and easy to use. click to zoom in and click again to zoom back out. You can choose dates as far in the future as you want by clicking the over arrow at the right side of the screen. The date picker is a mixture of Bootstrap and jquery and allows you to type in the date or select it from the popup image. You cannot choose a date before the current date a schedule must be made for the current day or for the future. The send button will query the database for shifts between the days you select and send emails to the employees who have shifts during that timeperiod. All employees and shift data is persistant. YOU MUST CLICK SAVE BEFORE YOU CLICK SEND!
+
+![](https://lh6.googleusercontent.com/-YX6-9o3Wdik/U1h1KXpQbeI/AAAAAAAAABs/V29A6cNFn6g/w1118-h699-no/zoomed+in.png)
+
+You may add employees to the database. New employees show up in your employee box where you may select an employee and then click on a start time and an end time. Delete an employee or a shift. (see known issues) When shift data has been set for a day when you zoom-out to the full screen again, the day will appear in a darkened color. You can click on any of the adjacent days and the focus will change to that day. 
+
+![](https://lh4.googleusercontent.com/-9R-lo0p9FZE/U1h1ErAyfEI/AAAAAAAAABk/8-c9wxch3SE/w1118-h711-no/Facelift_mainscreen.png)
+
+These next two shots show our updated theme.
+
+![](https://lh4.googleusercontent.com/-7vmoDHQ1k8w/U1h1De2z0iI/AAAAAAAAABc/uSnantQtVfk/w1118-h634-no/Facelift.png)
+
+This screen shot is of our our updated theme.
+
+#Future Work/ Known Issues
 Many new features could be added to the ScheduleME application:
 * We would like to implement an interface that allows for sending schedules via text in addition to email
-* Allow for shift persistence between sessions(we're already very close)
-* Allow for employee persistence between sessions(we're very close on this as well)
 * Create a separate interface for employees to be able to log on and look at their schedules
 * Make the Calendar responsive, also for mobile.
+* Export data to Google Calendar.
+
+##Known Issues
+*If you click an end time before the start time an x shows up on the screen.
+*Shifts are not sent in an email for the last day in your selection and if you only chose 1 day then no shifts are sent at all
+*Persistent data is permanent, after you click "save" even when you delete it from the app there is no way to take it out of the database at this point.
+*Email formatting is crazy and sometimes prints the same shift twice.
