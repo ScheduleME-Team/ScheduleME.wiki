@@ -54,6 +54,6 @@ Many new features could be added to the ScheduleME application:
 
 ##Known Issues
 * If you click an end time before the start time an x shows up on the screen.
-* (FIXED)Shifts are not sent in an email for the last day in your selection and if you only chose 1 day then no shifts are sent at all(FIXED)
+* (FIXED)<del>Shifts are not sent in an email for the last day in your selection and if you only chose 1 day then no shifts are sent at all</del>(FIXED)
 * Persistent data is permanent, after you click "save" even when you delete it from the app there is no way to take it out of the database at this point.
 * Email formatting is crazy and sometimes prints the same shift twice.
