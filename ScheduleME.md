@@ -40,4 +40,4 @@ Any workplace with multiple employees has to deal with the same task week in and
 http://codepen.io/bebop06/pen/GhCAb
 
 ## Team: 
-(2 to 4) Andrew Hyte ( L7ucky@gmail.com ), Jordan Montierth,
+(2 to 4) Andrew Hyte ( L7ucky at gmail.com ), Jordan Montierth,
